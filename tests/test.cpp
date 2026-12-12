@@ -3,7 +3,7 @@
 
 int main() {
     print::print("Hello, World!");
-    print::separator(0);
+    print::separator();
     print::separator(10);
     print::lnwarnln("This is a warning message.");
     print::separator(-5);

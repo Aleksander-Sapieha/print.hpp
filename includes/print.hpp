@@ -81,7 +81,7 @@ namespace print {
         std::cout << "\n";
     }
 
-    void separator(int length) {
+    void separator(int length = 20) {
         if (length > 0) {
             for (int i = 0; i < length; ++i) {
                 std::cout << "-";
