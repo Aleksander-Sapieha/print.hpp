@@ -17,15 +17,24 @@ int main() {
 
 list of functions provided by the header:
 
-- `void info(Args... args)`: Prints a message to the console with an "info" prefix.
-- `void infoln(Args... args)`: Prints a message to the console with an "info" prefix followed by a newline.
-- `void lninfoln(Args... args)`: Prints a new line, followed by a message to the console with an "info" prefix followed by a newline.
-- `void warn(Args... args)`: Prints a message to the console with a "warn" prefix.
-- `void warnln(Args... args)`: Prints a message to the console with a "warn" prefix followed by a newline.
-- `void lnwarnln(Args... args)`: Prints a new line, followed by a message to the console with a "warn" prefix followed by a newline.
-- `void error(Args... args)`: Prints a message to the console with an "error" prefix.
-- `void errorln(Args... args)`: Prints a message to the console with an "error" prefix followed by a newline.
-- `void lnerrorln(Args... args)`: Prints a new line, followed by a message to the console with an "error" prefix followed by a newline.
-- `void print(Args... args)`: Prints a message to the console.
-- `void println(Args... args)`: Prints a message to the console followed by a newline.
-- `void lnprintln(Args... args)`: Prints a new line, followed by a message to the console followed by a newline.
+- `void print::info(Args... args)`: Prints a message to the console with an "info" prefix.
+- `void print::infoln(Args... args)`: Prints a message to the console with an "info" prefix followed by a newline.
+- `void print::lninfoln(Args... args)`: Prints a new line, followed by a message to the console with an "info" prefix followed by a newline.
+- `void print::warn(Args... args)`: Prints a message to the console with a "warn" prefix.
+- `void print::warnln(Args... args)`: Prints a message to the console with a "warn" prefix followed by a newline.
+- `void print::lnwarnln(Args... args)`: Prints a new line, followed by a message to the console with a "warn" prefix followed by a newline.
+- `void print::error(Args... args)`: Prints a message to the console with an "error" prefix.
+- `void print::errorln(Args... args)`: Prints a message to the console with an "error" prefix followed by a newline.
+- `void print::lnerrorln(Args... args)`: Prints a new line, followed by a message to the console with an "error" prefix followed by a newline.
+- `void print::print(Args... args)`: Prints a message to the console.
+- `void print::println(Args... args)`: Prints a message to the console followed by a newline.
+- `void print::lnprintln(Args... args)`: Prints a new line, followed by a message to the console followed by a newline.
+
+
+## Installation
+
+To install the header file, run the following command as sudo in the project directory:
+
+```sh
+make install
+```
