@@ -1,6 +1,6 @@
 #pragma once
 
-#define ___PRINT_HPP_VERSION___ 3
+#define ___PRINT_HPP_VERSION___ 4
 
 // Standard includes
 #include <iostream>
