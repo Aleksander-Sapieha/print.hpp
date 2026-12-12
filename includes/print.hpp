@@ -1,6 +1,6 @@
 #pragma once
 
-#define ___PRINT_VERSION___ 1
+#define ___PRINT_VERSION___ 2
 
 // Standard includes
 #include <iostream>
@@ -65,24 +65,34 @@ namespace print {
 
     template<typename... Args>
     void print(Args... args) {
-        ((std::cout << " " << args), ...);
+        ((std::cout << args), ...);
     }
 
     template<typename... Args>
     void println(Args... args) {
-        ((std::cout << " " << args), ...);
+        ((std::cout << args), ...);
         std::cout << "\n";
     }
 
     template<typename... Args>
     void lnprintln(Args... args) {
         std::cout << "\n";
-        ((std::cout << " " << args), ...);
+        ((std::cout << args), ...);
         std::cout << "\n";
     }
 
-    void separator() {
-        std::cout << "--------------------\n";
+    void separator(int length) {
+        if (length > 0) {
+            for (int i = 0; i < length; ++i) {
+                std::cout << "-";
+            }
+        }
+        else{
+            for (int i = 0; i < 20; ++i) {
+                std::cout << "-";
+            }
+        }
+        std::cout << "\n";
     }
 
 } // namespace print

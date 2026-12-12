@@ -31,8 +31,10 @@ list of functions provided by the header:
 - `void print::lnprintln(Args... args)`: Prints a new line, followed by a message to the console followed by a newline.
 
 
-All functions support multiple arguments. They will be printed in order.
+All above functions support multiple arguments. They will be printed in order.
 
+Other functions:
+- `void print::separator(int length)`: Prints a separator line of the specified length. If the length is not positive, it defaults to 20.
 
 ## Installation
 
