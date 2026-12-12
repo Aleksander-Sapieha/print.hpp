@@ -30,6 +30,8 @@ list of functions provided by the header:
 - `void print::println(Args... args)`: Prints a message to the console followed by a newline.
 - `void print::lnprintln(Args... args)`: Prints a new line, followed by a message to the console followed by a newline.
 
+All functions support multiple arguments. They will be printed in order.
+
 
 ## Installation
 
